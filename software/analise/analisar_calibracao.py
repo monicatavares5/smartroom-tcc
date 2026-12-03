@@ -43,7 +43,7 @@ def ler(p):
             except (ValueError,KeyError,IndexError,TypeError): continue
     return groups
 
-def resumo(rows):
+def resumo(rows): 
     if not rows: return None
     mcs=Counter((r['sig'],r['mcs'],r['channel']) for r in rows)
     am=[r['amp_media'] for r in rows]
